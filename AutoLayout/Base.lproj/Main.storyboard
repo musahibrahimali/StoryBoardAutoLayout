@@ -1,24 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="AutoLayout" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" image="newbackground" translatesAutoresizingMaskIntoConstraints="NO" id="ymb-kr-icF">
+                                <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="nYS-TU-QFW">
+                                <rect key="frame" x="0.0" y="94" width="390" height="682"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rNQ-jw-6b1" userLabel="TopView">
+                                        <rect key="frame" x="0.0" y="0.0" width="390" height="194"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="diceeLogo" translatesAutoresizingMaskIntoConstraints="NO" id="FZQ-I7-jZa">
+                                                <rect key="frame" x="97" y="32.999999999999993" width="196" height="128"/>
+                                            </imageView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="FZQ-I7-jZa" firstAttribute="centerY" secondItem="rNQ-jw-6b1" secondAttribute="centerY" id="cAL-4h-aSf"/>
+                                            <constraint firstItem="FZQ-I7-jZa" firstAttribute="centerX" secondItem="rNQ-jw-6b1" secondAttribute="centerX" id="o2F-uj-DIk"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vwI-JX-e78" userLabel="MiddleView">
+                                        <rect key="frame" x="0.0" y="244" width="390" height="194"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="50" translatesAutoresizingMaskIntoConstraints="NO" id="qSE-Qu-h9E">
+                                                <rect key="frame" x="70" y="47" width="250" height="100"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="dice1" translatesAutoresizingMaskIntoConstraints="NO" id="Y6w-tH-gWY">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="dice1" translatesAutoresizingMaskIntoConstraints="NO" id="BG4-M0-41a">
+                                                        <rect key="frame" x="150" y="0.0" width="100" height="100"/>
+                                                    </imageView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="qSE-Qu-h9E" firstAttribute="centerY" secondItem="vwI-JX-e78" secondAttribute="centerY" id="GJx-9Z-whS"/>
+                                            <constraint firstItem="qSE-Qu-h9E" firstAttribute="centerX" secondItem="vwI-JX-e78" secondAttribute="centerX" id="ZSp-ZF-wt7"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dA3-pc-WJn" userLabel="BottomView">
+                                        <rect key="frame" x="0.0" y="488" width="390" height="194"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6CP-Yz-CrJ">
+                                                <rect key="frame" x="145" y="77" width="100" height="40"/>
+                                                <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="40" id="oct-gk-sly"/>
+                                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="100" id="tU3-Cc-QXv"/>
+                                                </constraints>
+                                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="ROLL" cornerStyle="small"/>
+                                                <connections>
+                                                    <action selector="rollButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="rMg-SL-Zqz"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="6CP-Yz-CrJ" firstAttribute="centerY" secondItem="dA3-pc-WJn" secondAttribute="centerY" id="4cp-Hv-OK3"/>
+                                            <constraint firstItem="6CP-Yz-CrJ" firstAttribute="centerX" secondItem="dA3-pc-WJn" secondAttribute="centerX" id="65b-xs-kkz"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ymb-kr-icF" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="2hm-rY-WtR"/>
+                            <constraint firstItem="nYS-TU-QFW" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="Db5-uE-TSs"/>
+                            <constraint firstAttribute="bottom" secondItem="ymb-kr-icF" secondAttribute="bottom" id="HWQ-6i-SBI"/>
+                            <constraint firstItem="nYS-TU-QFW" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Pjy-mh-sjr"/>
+                            <constraint firstAttribute="trailing" secondItem="ymb-kr-icF" secondAttribute="trailing" id="Vp2-CU-T6i"/>
+                            <constraint firstItem="ymb-kr-icF" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="i74-PY-mVF"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="nYS-TU-QFW" secondAttribute="trailing" id="sy3-aG-2Bw"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="nYS-TU-QFW" secondAttribute="bottom" id="weu-LP-JAf"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="ImageView1" destination="Y6w-tH-gWY" id="goh-pS-915"/>
+                        <outlet property="ImageView2" destination="BG4-M0-41a" id="iEz-yS-4K1"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="135.38461538461539" y="130.09478672985782"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="dice1" width="100" height="100"/>
+        <image name="diceeLogo" width="196" height="128"/>
+        <image name="newbackground" width="444.66665649414062" height="414.33334350585938"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
